@@ -7,9 +7,8 @@ import { CloudinarySMDCore } from "../core.js";
 import { encodeJSON, encodeSimple } from "../lib/encodings.js";
 import { compactMap } from "../lib/primitives.js";
 import { safeParse } from "../lib/schemas.js";
-import { RequestOptions } from "../lib/sdks.js";
+import { encodePath, RequestOptions } from "../lib/sdks.js";
 import { extractSecurity, resolveGlobalSecurity } from "../lib/security.js";
-import { pathToFunc } from "../lib/url.js";
 import { DatasourceExternalIdsRequest } from "../models/datasourceexternalidsrequest.js";
 import {
   DeleteMetadataFieldDatasourceRequest,
@@ -32,6 +31,9 @@ import { Result } from "../types/fp.js";
  *
  * @remarks
  * Removes specific values from a metadata field's datasource by their external IDs.
+ * By default the values are only marked inactive: they stop being offered, keep counting toward the datasource value limit, and can be restored.
+ * With `permanent` set to true the values are deleted for good: they are also removed from the assets that hold them, no longer count toward the limit, cannot be restored, and their external IDs can be used again. Assets themselves are never deleted. The reply then holds only the deleted values, `partial` set to true and the active `count`; an external ID that is already gone is skipped, so a repeated call succeeds.
+ * A permanent delete is refused, and nothing changes, when one of the values is assigned to more than the allowed number of assets (1000 by default), or when the field is mandatory and removing the values would leave an asset without a value in the field.
  */
 export function metadataFieldsDeleteMetadataFieldDatasource(
   client$: CloudinarySMDCore,
@@ -106,11 +108,14 @@ async function $do(
       charEncoding: "percent",
     }),
   };
-  const path$ = pathToFunc(
+  const pathResult$ = encodePath(
     "/v1_1/{cloud_name}/metadata_fields/{external_id}/datasource",
-  )(
     pathParams$,
   );
+  if (!pathResult$.ok) {
+    return [pathResult$, { status: "invalid" }];
+  }
+  const path$ = pathResult$.value;
 
   const headers$ = new Headers(compactMap({
     "Content-Type": "application/json",
