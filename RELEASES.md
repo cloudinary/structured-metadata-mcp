@@ -47,3 +47,11 @@ Based on:
 - Speakeasy CLI 1.808.1 (2.960.8) https://github.com/speakeasy-api/speakeasy
 ### Generated
 - [mcp-typescript v0.6.2] .
+
+## 2026-12-10 11:44:59
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.2 (2.970.2) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [mcp-typescript v0.6.3] .
