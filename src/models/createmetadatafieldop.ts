@@ -125,6 +125,7 @@ export type CreateMetadataFieldRequest = {
   default_disabled?: boolean | null | undefined;
   validation?: { [k: string]: any } | null | undefined;
   restrictions?: CreateMetadataFieldRestrictions | null | undefined;
+  group?: string | null | undefined;
   datasource?: CreateMetadataFieldDatasource | null | undefined;
   allow_dynamic_list_values?: boolean | null | undefined;
   alphabetically_sorted?: boolean | undefined;
@@ -150,6 +151,9 @@ export const CreateMetadataFieldRequest$zodSchema: z.ZodType<
   ]).nullable().optional().describe("The default value of the metadata field."),
   external_id: z.string().optional().describe(
     "The external ID of the metadata field.",
+  ),
+  group: z.string().nullable().optional().describe(
+    "The group used to organize this metadata field into a collapsible section in the UI. Defaults to \"default\". Purely presentational — it does not affect rules, search, or value validation.\n",
   ),
   label: z.string().describe("The label of the metadata field."),
   mandatory: z.boolean().nullable().optional().describe(

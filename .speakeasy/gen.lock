@@ -1,24 +1,24 @@
 lockVersion: 2.0.0
 id: cce51212-9f48-488d-9ded-b8a6fac39957
 management:
-  docChecksum: 188eb722bb93f4242ac79e556474fefe
-  docVersion: 0.5.5
-  speakeasyVersion: 1.808.1
-  generationVersion: 2.960.8
-  releaseVersion: 0.6.2
-  configChecksum: 1585be957726a2a74bf71583961430c7
+  docChecksum: 7dbbbfcf46753584148a10255e392ee3
+  docVersion: 0.7.4
+  speakeasyVersion: 1.814.2
+  generationVersion: 2.970.2
+  releaseVersion: 0.6.3
+  configChecksum: ea93223321e73010069cbffddd76e5c0
   repoURL: https://github.com/cloudinary/structured-metadata-mcp.git
   installationURL: https://github.com/cloudinary/structured-metadata-mcp
   published: true
 persistentEdits:
-  generation_id: b33fa91c-63cd-4c7b-9aa0-956a3ffb6335
-  pristine_commit_hash: 0be3f5d092df9ab75f2c3e99e1c7c5facc3d8e37
-  pristine_tree_hash: 3c43c1fac86bc05a0194a3775541eec4171c716f
+  generation_id: e695672b-d548-461b-86ad-6526015dc674
+  pristine_commit_hash: 6084199c3c97d91529b961ab8b3d970c4a2a1a69
+  pristine_tree_hash: 7ee0f9e3b54d4bece69f10b87671e16bb26c4bd5
 features:
   mcp-typescript:
     additionalDependencies: 0.1.0
     constsAndDefaults: 0.1.2
-    core: 2.0.5
+    core: 2.0.9
     customSecuritySchemes: 0.1.1
     defaultEnabledRetries: 0.1.0
     enumUnions: 0.1.0
@@ -52,80 +52,88 @@ trackedFiles:
     pristine_git_object: 4f9e60a9462fc4def738d60c3aaadf8232ef185f
   manifest.json:
     id: ca642a226869
-    last_write_checksum: sha1:29b037eff161767495f775743de28731085b48a0
-    pristine_git_object: 3a267dfe63a51641f8dcdddf10284e173a89d3d2
+    last_write_checksum: sha1:6f3a9a160b0a5af1c2c138790b336b40ae903ca1
+    pristine_git_object: aa7d15b4f02b53e58a829bee0b39caa151d6a0de
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:6906fb882250e0f1c6862b6fd603842931d0d937
-    pristine_git_object: 31d4ca3dda79468ca9271bc5488e419deea3b8cb
+    last_write_checksum: sha1:2671614dbb3cf18c283688ef599737b798686b4b
+    pristine_git_object: 29fd7332791298fd16bbf4868ea4beae4927e146
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:674f27bd6d7e037e6571f6ad9b5984c57b35b460
     pristine_git_object: 59ff6303c3b503a0ed01223f7815727bf6143882
   src/funcs/metadataFieldsCreateMetadataField.ts:
     id: 585a6ffb0bc5
-    last_write_checksum: sha1:697c1e0a6cd978fb870b787a0abaf2f89916ffb4
-    pristine_git_object: ea88dfe1719b6a4ad79bad681f92f21b6a017e36
+    last_write_checksum: sha1:d6dc9c31e3822b16f657d12151d17faea7be1dd2
+    pristine_git_object: 8a71a81ed4e84b8c96aaec1676a822b1dbb3a0d0
   src/funcs/metadataFieldsDeleteMetadataField.ts:
     id: afc976ae95f5
-    last_write_checksum: sha1:5a1b127790526da0113a875e743eaa1799981eb0
-    pristine_git_object: 5c62c5ca2d270555b0ad16d146af299d87736ac7
+    last_write_checksum: sha1:171822e7c582edcb0325b03ffc845e45d074f102
+    pristine_git_object: 69b9ad9c8ea46d6929187c3b3b958fc06026120c
   src/funcs/metadataFieldsDeleteMetadataFieldDatasource.ts:
     id: 05dec5189251
-    last_write_checksum: sha1:5e5869d6599ea23d748ca3265493b288787b6d40
-    pristine_git_object: 810f6d6f733ff2c8f6d7951045b357bc98413715
+    last_write_checksum: sha1:29f0c1f2cca52ee3fb4e686ba373877c5b4fcaf1
+    pristine_git_object: 7b7a8a13d8ae8a6ccead25e3b88513b9f1a3c6e8
   src/funcs/metadataFieldsGetMetadataField.ts:
     id: a038a2f4c03a
-    last_write_checksum: sha1:f5907c3bfa029315f3cf6a94d724dfbea7177326
-    pristine_git_object: b71e69fdee40e80bb77fae2c354f630cf27dd009
+    last_write_checksum: sha1:1377613ac9622bf010e16402774e9d7aa423b5a7
+    pristine_git_object: fae2975b68559c9c80ce2d498b1099008e13cd2d
   src/funcs/metadataFieldsListMetadataFields.ts:
     id: 951fc82d0d74
-    last_write_checksum: sha1:2d3050576978d7bc3a790ea7237962dd86ef1778
-    pristine_git_object: 28342b3bf4cfe8e8e38b9f2813c1a02be83c8fe3
+    last_write_checksum: sha1:e9bee6bf82be3e704157b47d014590a2a07ea862
+    pristine_git_object: a4f97210c66249dae507c6c30b50c40795047854
+  src/funcs/metadataFieldsOrderMetadataFieldDatasource.ts:
+    id: a6a665ee2349
+    last_write_checksum: sha1:a41cbcba6e0f688bc6c78e90d8a2a351e4a3aa22
+    pristine_git_object: f96bf9029647849d45f5a1708f60f0c1ad1b1cda
+  src/funcs/metadataFieldsOrderMetadataFieldDatasourcePost.ts:
+    id: "366538498673"
+    last_write_checksum: sha1:8f71acdab2cf250b2e531496591b5022394991b9
+    pristine_git_object: 002c2d05708b7f5ab976e3ade6df72b3fa27355b
   src/funcs/metadataFieldsReorderMetadataField.ts:
     id: 90b34d4f7184
-    last_write_checksum: sha1:3ae8c5e4cba7d2e2a240af4f975063ac8542c0c7
-    pristine_git_object: 4abd3def08000700c0eab51e0935083110324d1e
+    last_write_checksum: sha1:fa6bd9bb4175efe45b133d2417fb5d2b4ab49737
+    pristine_git_object: 32926531b94ed42a2e570c3577bed8c269aa98a4
   src/funcs/metadataFieldsReorderMetadataFields.ts:
     id: 70032b65d4cb
-    last_write_checksum: sha1:f971a876775fbb8b8896c9e7e5a115cad8e0847d
-    pristine_git_object: 1d187c06a11957e25663abdc91942c4bf7946e2e
+    last_write_checksum: sha1:8ad74fe877048b5b4329bf2fc8e7642d929a3274
+    pristine_git_object: aa3e2f5a1d45f7778add14797f7ff8e80e222fcd
   src/funcs/metadataFieldsRestoreMetadataFieldDatasource.ts:
     id: 46b728ffd266
-    last_write_checksum: sha1:4fb541961f86bb746c254b8a72aca3af4f6fc67c
-    pristine_git_object: 1a7afe52598607d7b30ce8ac5efe9cc766c9f862
+    last_write_checksum: sha1:8efc30eccf63bf692e912b349104501ea9e640c6
+    pristine_git_object: f19d56cd907e4d49c0d2e930538b0902bc6bcc98
   src/funcs/metadataFieldsSearchDatasourceInMDField.ts:
     id: 95fec19c52c7
-    last_write_checksum: sha1:61d8897ab55394f50ed7372402e27466ac8dad83
-    pristine_git_object: 2441b6cad30fc143fe73497bdd542699b043a938
+    last_write_checksum: sha1:73d6089d8fd9f9945508786d5d24954caf7617f4
+    pristine_git_object: a67ac215a38eea8bfa3150f3b012760d3e22c566
   src/funcs/metadataFieldsSearchMetadataFieldDatasource.ts:
     id: 16725f01c53d
-    last_write_checksum: sha1:d36c69571e9abeccb2fcfb846b264db24b809a00
-    pristine_git_object: 6a0d4a46c708be0e171ba2e9ffed59ca2fbea263
+    last_write_checksum: sha1:328866ab1e88543d612e7e809678396adf34b7c7
+    pristine_git_object: 1dec1bd9c5b484fe26b58a4bffaba6f584ac0218
   src/funcs/metadataFieldsUpdateMetadataField.ts:
     id: e01a3b845ddc
-    last_write_checksum: sha1:ac22190edb6bcd9b5ca3975480ebe61bfd3e56d7
-    pristine_git_object: 54dc80cadd2b0ef05da9835d1d998c9b21bd6790
+    last_write_checksum: sha1:4d2b2480eb76a9d75044acf43da141747cd55ddc
+    pristine_git_object: abb22f3ad480319b8c598b7d09b986e56bc74ed5
   src/funcs/metadataFieldsUpdateMetadataFieldDatasource.ts:
     id: 76f0b808097f
-    last_write_checksum: sha1:eab744379a4aa379249aebe6773c6eb01402fabe
-    pristine_git_object: 0f86ae3a513be52ccba3eb1e868d67f9813f78a8
+    last_write_checksum: sha1:fb551aeaa8d965e55546f1720a66f684715c0480
+    pristine_git_object: 685745651b3f6006d8fc23d901f642e2980eed6d
   src/funcs/metadataRulesCreateMetadataRule.ts:
     id: 32872314b437
-    last_write_checksum: sha1:70ab96452180a7ba9d6114b29caac0fe4d1f391c
-    pristine_git_object: b40efd59d0b5cba9d910401b6e0bd39e0ee1b484
+    last_write_checksum: sha1:c4bb6b0d5c6d55a4237c3b2c938410ddef7bb59f
+    pristine_git_object: 83fa1c9ce2656290c4aad795049c884c754d3544
   src/funcs/metadataRulesDeleteMetadataRule.ts:
     id: 308b11bfdd48
-    last_write_checksum: sha1:a54621d9c639ed61c0f78ae0274d501ef87112e7
-    pristine_git_object: d2f2980f32ac427468463392fe2cf327b037ee94
+    last_write_checksum: sha1:06e14f6e76e22e8617c016bb1d622c8fafceac22
+    pristine_git_object: 5936339e5d6e9b795ac06766dff542b037ddb5d8
   src/funcs/metadataRulesListMetadataRules.ts:
     id: cafbbbb23a0d
-    last_write_checksum: sha1:8d20291c9229a08cc839cd7b221379272b8e1959
-    pristine_git_object: 46ed7a13470bbfeabfb4148de60492311bc18f2b
+    last_write_checksum: sha1:99a64ae20fe78987c5f63ea9303d65fd8734c876
+    pristine_git_object: 5d64c817992682813905ee3608d281faa62812a9
   src/funcs/metadataRulesUpdateMetadataRule.ts:
     id: ade9a59e0a70
-    last_write_checksum: sha1:f69fb126282d39840544bcceb1e9e05026b8ec1c
-    pristine_git_object: 5ff674e48788a87cfd05a04915c9e0b716b4d51e
+    last_write_checksum: sha1:805237075534f172fb6a02096b2fcf0d102fdba0
+    pristine_git_object: 4c97a4aa47cbcfb2c09e0a51f85e1dcb5419f848
   src/hooks/hooks.ts:
     id: a2463fc6f69b
     last_write_checksum: sha1:36c7bf5c31e0986fba9e0f9db28a769be7904ffd
@@ -140,16 +148,16 @@ trackedFiles:
     pristine_git_object: ccd5e5d812cb4d21a1013c89f04daad9d2f72190
   src/landing-page.ts:
     id: ef64a6ee46d7
-    last_write_checksum: sha1:40a02c2ac74806e40e64a0c9a2889683980f3f38
-    pristine_git_object: 73fc023a05505a801f27b29eeff8f06fae5080cf
+    last_write_checksum: sha1:74cc967cbc44a75a8b8762723db029fd19bc84c4
+    pristine_git_object: 0dfafba0afd66777a6cb57fbbd09d4f92dbc21b2
   src/lib/base64.ts:
     id: "598522066688"
     last_write_checksum: sha1:716fa8938b85035068c8bc0586e92aa17f8e21a2
     pristine_git_object: b45f432798e2151eee7f6eb4df628b7310942c01
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:92fb86049d48cea15d3e17a6a6efe341237b550f
-    pristine_git_object: 0aac26abb5ed24220320f82f38ca8e5443df23d0
+    last_write_checksum: sha1:f0e14e16ca300dc69535fca63898bcf436acd46e
+    pristine_git_object: ba4ce9a9dde75c035d009631076a990f521a77a3
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:73dbff8f71fbbc62b58fb98d03fc0dee847fe96b
@@ -188,16 +196,16 @@ trackedFiles:
     pristine_git_object: c05ed79db28f51121a621e195842e64aaf85f755
   src/lib/sdks.ts:
     id: 8a6d91f1218d
-    last_write_checksum: sha1:e12ee73688f594199550b9f6421aeab6d79a1e7d
-    pristine_git_object: 2649242b53c884f994e8003d3ed8afff64a564ac
+    last_write_checksum: sha1:5acc21953d645365dd220f9ab378added07171d6
+    pristine_git_object: dcf2ec5323f227311cc4c95de86fa75892e13017
   src/lib/security.ts:
     id: 0502afa7922e
     last_write_checksum: sha1:fb352a508aa8bba8c0cb9cbd8de45c81e04d3327
     pristine_git_object: 4a3fe3a84efc15258bcb74dd04ea36b91fec1437
   src/lib/url.ts:
     id: b0057e24ed76
-    last_write_checksum: sha1:f4b6ce0ff024f800fa438fb082f8f7faae50172c
-    pristine_git_object: 46b8b36297b90de55ad6a273f6cc26e4cb227261
+    last_write_checksum: sha1:ab357a4966482b5278a9b9ce7614b4292b362788
+    pristine_git_object: 351d8eafb1bf3f3be8055f5443fdc51f13531543
   src/mcp-server/build.mts:
     id: f7a2ed2de4d7
     last_write_checksum: sha1:fc08ccde7b8703a94411bb37b97ba5dd51a686db
@@ -236,8 +244,8 @@ trackedFiles:
     pristine_git_object: 6cb5d7873664b8cd569d107ee3f15d1ffbf52bee
   src/mcp-server/mcp-server.ts:
     id: aabbc4ab07c1
-    last_write_checksum: sha1:9c51e14fb5814662381f4c7e18f2191afcd1f64e
-    pristine_git_object: f6b122cf8e536e09ca0e44986311fdd1598e88c3
+    last_write_checksum: sha1:80c9b215023d55f0a44a74b398fbc87963a5aade
+    pristine_git_object: c38cce09b28a0f69f6d0bf68c99b0ba730b98489
   src/mcp-server/prompts.ts:
     id: 26f3d73cbf31
     last_write_checksum: sha1:a70c80bfb5a5a3b9a0770e250a62b94c06cd9b7c
@@ -252,8 +260,8 @@ trackedFiles:
     pristine_git_object: bfe5b8c02a786e0eb71cdfdab43b6043cb87a466
   src/mcp-server/server.ts:
     id: 2784dd48e82a
-    last_write_checksum: sha1:bead40a75a4c1e05232020b7c714a17c21a91234
-    pristine_git_object: 5c42f7563d4d1b05d6caef6c029ba9e166819630
+    last_write_checksum: sha1:a6b29ac91ed4239919440d568ec5d2ee0ab81c23
+    pristine_git_object: 8b0fbdced0655ad7b513764d70dc41b527982f84
   src/mcp-server/shared.ts:
     id: 074e80d4be1e
     last_write_checksum: sha1:84222f4deea46fec7c7897f0ef6a66712fc7dff7
@@ -272,8 +280,8 @@ trackedFiles:
     pristine_git_object: 0752e34faa74807752c51798d049c7f93db4427c
   src/mcp-server/tools/metadataFieldsDeleteMetadataFieldDatasource.ts:
     id: 925e256a46da
-    last_write_checksum: sha1:2066a4298a3bcaddaa0d18d197febf180afcd327
-    pristine_git_object: 09377fc3441e6c4bd53a2eb2bc654f53c6b94758
+    last_write_checksum: sha1:84025651ace46e20d5bd598ba561d83b84927926
+    pristine_git_object: 944f3e5ec62f1a2dd05231ec0003fc0f4a28fbe7
   src/mcp-server/tools/metadataFieldsGetMetadataField.ts:
     id: "395597030e76"
     last_write_checksum: sha1:dd8c3379b7e14abeb5cd42c089285b89826d07b3
@@ -320,16 +328,20 @@ trackedFiles:
     pristine_git_object: 1643b8371d9b1fe7b636bd56caba82c85b42dfb3
   src/models/createmetadatafieldop.ts:
     id: 22e1b361a5ea
-    last_write_checksum: sha1:773672380750a1e05442d48c34e58acfbe4aaa3f
-    pristine_git_object: b80412079c8a95909287e9f2676360831cc4901b
+    last_write_checksum: sha1:18743d91b1d8989685d58462176b151104f999ad
+    pristine_git_object: a62ca45cff22dcde6c15c27a7d505044802c344c
   src/models/createmetadataruleop.ts:
     id: a04504005165
     last_write_checksum: sha1:19b440df5d3f70ca340206f84b8f5341d970dc74
     pristine_git_object: 4aa8c5c8d5fef3cfc0acffc66effc0b7eec03486
   src/models/datasourceexternalidsrequest.ts:
     id: 2510e31c67a5
-    last_write_checksum: sha1:750dc3d9ca3a495ccfa542e2a512de34a160e5d8
-    pristine_git_object: 8f021c909fa3c02b2a591dcb3cc3ef51047fdebe
+    last_write_checksum: sha1:dab2382340ac4dde15eb4d5329de7799ba58089f
+    pristine_git_object: d5044deda25bee9fb8fcb75d649933f8d860cfa5
+  src/models/datasourceorderrequest.ts:
+    id: d97181a3c37b
+    last_write_checksum: sha1:f5b97202291e6ca413f9813f57823887e783d9ea
+    pristine_git_object: 8f6756fb182c43abd728437fc55d1695c53213a5
   src/models/datasourcesearchinfieldrequest.ts:
     id: f15399f93c0b
     last_write_checksum: sha1:e9805e70c01d06538088dbe844888a935f19d7e8
@@ -396,16 +408,16 @@ trackedFiles:
     pristine_git_object: ebaf55c8d59002224af078ecd3efdb4cf8791606
   src/models/metadatafield.ts:
     id: 23e37dbac746
-    last_write_checksum: sha1:91102c61fb19ea5e79e36a84db76c29c66eb35dc
-    pristine_git_object: 337a3b717e3aee5aa54a32483c3c6d6c3d9da4f4
+    last_write_checksum: sha1:1c4a9487b7f632ce1291662dc636d4a6f4d59a61
+    pristine_git_object: 7840bb451c22c6f21ccc4fb97d38aa967956b3a0
   src/models/metadatafielddatasourcevalue.ts:
     id: 51c7e4cb8022
-    last_write_checksum: sha1:bf7ff582cd63449794c703bf8559071a0b4c3101
-    pristine_git_object: f158b51faf5ea3ac2336516e901e679d02a9771b
+    last_write_checksum: sha1:1465a176d69aa61ad5f708ca526742d2bb6d7899
+    pristine_git_object: c0adc32ba8bf0c31f2fa31e474e8bdd50fe12ea2
   src/models/metadatafielddatasourcevaluesarray.ts:
     id: c2c679b0532a
-    last_write_checksum: sha1:a6b87134b8994e1bf127e90227f1f4ccd4b39e11
-    pristine_git_object: da0f4df1fa6337c991bfe6df9860a25931d6e2e3
+    last_write_checksum: sha1:557dae608ec4a8d1977b0a50f114f1b08dfa3fc9
+    pristine_git_object: 225029cbb550171425c7dc845b7807e52a14857e
   src/models/metadatafieldslistresponse.ts:
     id: 5713719e35b3
     last_write_checksum: sha1:028e71a003d9f8750a6fbe578aba1381e5a034a2
@@ -430,6 +442,14 @@ trackedFiles:
     id: b3742d3f2e49
     last_write_checksum: sha1:86183a8d7ed4804dce0bd99d2a2f76c2101e8ccb
     pristine_git_object: e547b4f9d66c8fae25127248ddabbbf73aeb4e11
+  src/models/ordermetadatafielddatasourceop.ts:
+    id: 3658e1fb8686
+    last_write_checksum: sha1:d2e82ca1966c6a53ccc31085564f18a6f720b26d
+    pristine_git_object: 6b8793f9b7d2e0c1acb0d7c2eda9257b5f09e9f3
+  src/models/ordermetadatafielddatasourcepostop.ts:
+    id: d98bbc2a555c
+    last_write_checksum: sha1:93f74c196d23f2401d19c6cb05dc56ffc22c957c
+    pristine_git_object: 002269bac1b5042a50b55db289bbce7d9df344d6
   src/models/reordermetadatafieldop.ts:
     id: 391c5c6b769b
     last_write_checksum: sha1:b09b83eba8740c165d35734eb84c005255ea2da3
@@ -500,8 +520,8 @@ trackedFiles:
     pristine_git_object: 51eada7189c23d8e2d6fce49ad10f05bd624b0e8
   src/tool-names.ts:
     id: a9977280f9eb
-    last_write_checksum: sha1:496949f996ad46ef309b1bfafa1e474e53d07f87
-    pristine_git_object: 83747003545feab99943372c90a4bce0c2806fb0
+    last_write_checksum: sha1:ed48df7f98cc18a5b9ddeebf8542327a27c07c29
+    pristine_git_object: 0ab0a69b86ae961900df40ca2534aae078ce6055
   src/types/async.ts:
     id: fac8da972f86
     last_write_checksum: sha1:042571ad6be7fd5ce5a93b292b9c1aefc21ebff7
@@ -541,10 +561,10 @@ examples:
         path:
           cloud_name: "<value>"
       requestBody:
-        application/json: {"type": "set", "label": "<value>", "alphabetically_sorted": true}
+        application/json: {"type": "set", "label": "<value>", "group": "address", "alphabetically_sorted": true}
       responses:
         "200":
-          application/json: {"alphabetically_sorted": true}
+          application/json: {"group": "address", "alphabetically_sorted": true}
         "400":
           application/json: {"error": {"message": "<value>"}}
   listMetadataFields:
@@ -565,7 +585,7 @@ examples:
           cloud_name: "<value>"
       responses:
         "200":
-          application/json: {"alphabetically_sorted": true}
+          application/json: {"group": "address", "alphabetically_sorted": true}
         "401":
           application/json: {"error": {"message": "<value>"}}
   updateMetadataField:
@@ -575,10 +595,10 @@ examples:
           external_id: "<id>"
           cloud_name: "<value>"
       requestBody:
-        application/json: {"alphabetically_sorted": true}
+        application/json: {"group": "address", "alphabetically_sorted": true}
       responses:
         "200":
-          application/json: {"alphabetically_sorted": true}
+          application/json: {"group": "address", "alphabetically_sorted": true}
         "400":
           application/json: {"error": {"message": "<value>"}}
   deleteMetadataField:
@@ -649,7 +669,7 @@ examples:
           external_id: "<id>"
           cloud_name: "<value>"
       requestBody:
-        application/json: {"external_ids": ["<value 1>", "<value 2>"]}
+        application/json: {"external_ids": ["<value 1>", "<value 2>"], "permanent": false}
       responses:
         "200":
           application/json: {}
@@ -678,7 +698,7 @@ examples:
           external_id: "<id>"
           cloud_name: "<value>"
       requestBody:
-        application/json: {"external_ids": ["<value 1>", "<value 2>", "<value 3>"]}
+        application/json: {"external_ids": ["<value 1>", "<value 2>", "<value 3>"], "permanent": false}
       responses:
         "200":
           application/json: {}
@@ -730,7 +750,34 @@ examples:
           application/json: {"success": false}
         "400":
           application/json: {"error": {"message": "<value>"}}
+  orderMetadataFieldDatasourcePost:
+    speakeasy-default-order-metadata-field-datasource-post:
+      parameters:
+        path:
+          external_id: "<id>"
+          cloud_name: "my_cloud"
+      requestBody:
+        application/json: {"order_by": "value", "direction": "asc"}
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"error": {"message": "<value>"}}
+  orderMetadataFieldDatasource:
+    speakeasy-default-order-metadata-field-datasource:
+      parameters:
+        path:
+          external_id: "<id>"
+          cloud_name: "my_cloud"
+      requestBody:
+        application/json: {"order_by": "value", "direction": "asc"}
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"error": {"message": "<value>"}}
 examplesVersion: 1.0.2
+releaseNotes: "## Mcp-typescript SDK Changes:\n* `CloudinarySMD.metadata_fields.deleteMetadataFieldDatasource()`: \n  *  `request.datasource_external_ids_request.permanent` **Added**\n  *  `response` **Changed** (Breaking ⚠️)\n* `CloudinarySMD.metadata_fields.createMetadataField()`: \n  *  `request.group` **Added**\n  *  `response.group` **Added**\n* `CloudinarySMD.metadata_fields.listMetadataFields()`:  `response.metadata_fields[].group` **Added**\n* `CloudinarySMD.metadata_fields.getMetadataField()`:  `response.group` **Added**\n* `CloudinarySMD.metadata_fields.updateMetadataField()`: \n  *  `request.metadata_field.group` **Added**\n  *  `response.group` **Added**\n* `CloudinarySMD.metadata_fields.updateMetadataFieldDatasource()`:  `response` **Changed**\n"
 generatedFiles:
   - .dxtignore
   - .gitattributes

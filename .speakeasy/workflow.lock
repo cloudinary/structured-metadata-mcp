@@ -1,18 +1,18 @@
-speakeasyVersion: 1.808.1
+speakeasyVersion: 1.814.2
 sources:
     CloudinarySMD-MCP-OAS:
         sourceNamespace: cloudinary-structured-metadata-mcp-oas
-        sourceRevisionDigest: sha256:100a218d96e6f4ff65d669e52b204abb0a157e75a948a8aa4e0c432b70c435bc
-        sourceBlobDigest: sha256:2090fcbd214524692bd0f0ae9e58a46541d739dbc63f17c5fba6b4bd357fbd37
+        sourceRevisionDigest: sha256:77a068f5d51dd4d7050a8598fe8c447b6d636ffb389491b5ab1c7092b41744e0
+        sourceBlobDigest: sha256:f79d2ac9b6bcd0215246bdc8f4c3cdae6a4c8b0b973b7a783da1e13663cf07a9
         tags:
             - latest
-            - 0.5.5
+            - 0.7.4
 targets:
     cloudinary-structured-metadata-mcp:
         source: CloudinarySMD-MCP-OAS
         sourceNamespace: cloudinary-structured-metadata-mcp-oas
-        sourceRevisionDigest: sha256:100a218d96e6f4ff65d669e52b204abb0a157e75a948a8aa4e0c432b70c435bc
-        sourceBlobDigest: sha256:2090fcbd214524692bd0f0ae9e58a46541d739dbc63f17c5fba6b4bd357fbd37
+        sourceRevisionDigest: sha256:77a068f5d51dd4d7050a8598fe8c447b6d636ffb389491b5ab1c7092b41744e0
+        sourceBlobDigest: sha256:f79d2ac9b6bcd0215246bdc8f4c3cdae6a4c8b0b973b7a783da1e13663cf07a9
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
@@ -37,6 +37,3 @@ workflow:
             publish:
                 npm:
                     token: $npm_token
-                mcpRegistry:
-                    auth: http
-                    token: $mcp_registry_token
