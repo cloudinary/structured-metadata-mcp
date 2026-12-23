@@ -173,6 +173,7 @@ The MCP server supports the following environment variables:
 | `CLOUDINARY_API_KEY` | Your Cloudinary API key | Yes |
 | `CLOUDINARY_API_SECRET` | Your Cloudinary API secret | Yes |
 | `CLOUDINARY_URL` | Complete Cloudinary URL (alternative to individual vars) | No |
+| `CLOUDINARY_COLLECT_HEADERS` | Collect API response headers (see below) | No |
 
 ### CLOUDINARY_URL Format
 
@@ -181,6 +182,41 @@ You can use a single `CLOUDINARY_URL` instead of individual variables:
 ```bash
 CLOUDINARY_URL=cloudinary://API_KEY:API_SECRET@CLOUD_NAME
 ```
+
+### Response Header Collection
+
+You can configure the server to include Cloudinary API response headers (such as `x-request-id` and rate limit info) in tool output. This is useful for debugging and monitoring.
+
+Set `CLOUDINARY_COLLECT_HEADERS` to control which headers are collected:
+
+```bash
+# Collect all response headers
+CLOUDINARY_COLLECT_HEADERS=true
+
+# Collect specific headers by exact name (comma-separated)
+CLOUDINARY_COLLECT_HEADERS=x-request-id,x-featureratelimit-limit,x-featureratelimit-remaining
+
+# Mix exact names, prefix matching, and regex matching
+CLOUDINARY_COLLECT_HEADERS=x-request-id,prefix:x-featureratelimit-
+```
+
+#### Header matching specs
+
+Each entry in the comma-separated list is matched against response header names:
+
+| Format | Example | Behaviour |
+|--------|---------|-----------|
+| exact name | `x-request-id` | matches only `x-request-id` |
+| `prefix:<value>` | `prefix:x-featureratelimit-` | matches any header starting with `x-featureratelimit-` |
+| `regex:<pattern>` | `regex:ratelimit` | matches any header whose name contains `ratelimit` |
+
+You can also set this via the `CLOUDINARY_URL` query parameter:
+
+```bash
+CLOUDINARY_URL=cloudinary://API_KEY:API_SECRET@CLOUD_NAME?collect_headers=true
+```
+
+When enabled, collected headers appear in an `_headers` field in the tool response. When not set, no headers are collected and responses are unchanged.
 
 <!-- Start Authentication [security] -->
 ## Authentication
